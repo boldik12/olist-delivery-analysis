@@ -1,0 +1,18 @@
+# Data – CSV se stahují z Kaggle (viz README), do gitu nepatří
+data/*
+!data/.gitkeep
+*.csv
+*.zip
+
+# Osobní poznámky / kontext pro AI asistenta
+CLAUDE.md
+.claude/
+
+# Power BI – dočasné a záložní soubory
+*.pbix.bak
+~$*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,12 @@
+-- =====================================================================
+-- 01_schema.sql – vytvoření databáze a tabulek (MySQL 8)
+-- Projekt: Olist – doručení vs. spokojenost a retence
+-- =====================================================================
+-- TODO:
+--   [ ] CREATE DATABASE olist; USE olist;
+--   [ ] tabulky: customers, orders, order_items, order_payments,
+--       order_reviews, products, sellers, product_category_name_translation
+--   [ ] datové typy (DATETIME pro časy, DECIMAL pro ceny)
+--   [ ] primární klíče – pozor: review_id NENÍ unikátní
+--   [ ] (volitelně) cizí klíče / indexy na join sloupce
+-- =====================================================================

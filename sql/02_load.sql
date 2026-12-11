@@ -1,0 +1,12 @@
+-- =====================================================================
+-- 02_load.sql – načtení CSV z ../data (LOAD DATA LOCAL INFILE)
+-- =====================================================================
+-- TODO:
+--   [ ] povolit local_infile
+--   [ ] LOAD DATA pro každou tabulku (FIELDS TERMINATED BY ',',
+--       ENCLOSED BY '"', IGNORE 1 LINES)
+--   [ ] prázdné řetězce v datumech → NULL (NULLIF)
+--   [ ] kontrola počtů řádků po načtení:
+--       orders 99 441 | customers 99 441 | order_items 112 650
+--       payments 103 886 | reviews ~99 200 | products 32 951 | sellers 3 095
+-- =====================================================================

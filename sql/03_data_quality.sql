@@ -1,0 +1,14 @@
+-- =====================================================================
+-- 03_data_quality.sql – kontroly kvality dat
+-- Zjištění zapisuj do docs/data_quality_notes.md
+-- =====================================================================
+-- TODO:
+--   [ ] 1. unikátnost klíčů (order_id, customer_id, review_id …)
+--   [ ] 2. customer_id vs. customer_unique_id (dopad na retenci)
+--   [ ] 3. rozložení order_status
+--   [ ] 4. logické chyby v datech (doručeno před odesláním apod.)
+--   [ ] 5. neúplné měsíce na začátku/konci období
+--   [ ] 6. objednávky bez položek / plateb / recenzí
+--   [ ] 7. rekonciliace plateb vs. price + freight
+--          (agregovat zvlášť PŘED JOINem)
+-- =====================================================================
